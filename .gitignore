@@ -17,12 +17,6 @@
 # Dependency directories (remove the comment below to include it)
 vendor/
 
-# Kubeseal fetch (never commit cluster sealing cert)
-deploy/kustomize/cert.pem
-
-# Kubeseal secrets pre-encrypt
-deploy/kustomize/secrets/gelift-tracker-secrets.k3s.yaml
-
 # Go workspace file
 go.work
 go.work.sum
